@@ -1,0 +1,215 @@
+
+
+
+@media screen and (min-width:1320px){
+ 
+}
+
+
+@media screen and (min-width:768px){
+   
+}
+
+@media only screen and (max-width: 1320px) {
+
+   
+}
+
+
+@media only screen and (max-width: 1600px) {
+
+    
+}
+
+@media only screen and (max-width: 1599px) {
+
+     
+    
+}
+
+@media only screen and (max-width: 1439px) {
+    
+
+}
+
+@media only screen and (max-width: 1365px) {
+ 
+    
+}
+
+@media only screen and (max-width: 1279px) {
+.about_your_space .slick-prev {  left: 36% !important;}
+.about_your_space .slick-next {  right: 37% !important;}
+.ancer_part { left: 19px;}
+.colong_sec_top ul li { margin-right: 24px;}  
+.booking_btn_prt a {
+    width: 43%;}
+
+
+}
+
+@media only screen and (max-width: 1199px) {
+  
+}
+
+
+@media only screen and (max-width: 1023px) {
+.ancer_part {  left: 112px;}
+.about_your_space .slick-prev {  left: 33% !important; }
+.about_your_space .slick-next {  right: 33% !important;  }
+.top_cities_sec .slick-prev {  bottom: -24px;  left: 38% !important;}
+.top_cities_sec .slick-next {  position: absolute;   bottom: -25px;  right: 39% !important;}
+.about_left_prt a {  text-decoration: none;  margin-top: 17px;   margin-bottom: 33px;  }
+.popular_main_sec .slick-prev {  bottom: -58px;  left: 39% !important; }
+.popular_main_sec .slick-next {  right: 40% !important;}
+.Institutions_main .slick-prev { left: 38% !important;}
+.Institutions_main .slick-next { right: 39% !important; }
+.top_cities_sec .slick-next { right: 2% !important;  }
+.ancer_part {   left: 19px; }
+
+.popular_main_sec .slick-next {
+    right: 0% !important;
+  }
+  .Institutions_main .slick-next{ right: 0px !important}
+ 
+
+ 
+
+}
+
+@media only screen and (max-width: 991px) {
+.top_cities_sec .slick-next {   right: 36% !important;   }
+.top_cities_sec .slick-prev {  bottom: -24px;  left: 35% !important;  }  
+.about_your_space .slick-next {  right: 34% !important;  } 
+.popular_main_sec .slick-next {  right: 38% !important;  }
+.popular_main_sec .slick-prev { bottom: -58px;  left: 36% !important;  }
+.Institutions_main .slick-next{right: 48% !important;}
+.ancer_part {  left: 80px; }
+.Institutions_main .slick-next {  right: 36% !important; }
+.Institutions_main .slick-prev {  left: 35% !important;  }
+.header_top .search_prt { background-color: #ff5700; }
+
+
+
+}
+
+@media only screen and (max-width: 767px) {
+  .ancer_part {  left: 193px; } 
+   .top_cities_sec {   margin-bottom: 17px; }
+   .colong_sec_top ul li {
+    width: inherit;
+    text-align: left;
+    padding-left: 41px;
+    display: inline-block;
+  }
+  .colong_sec_top ul li {
+    margin-right: 63px;
+  }
+  .call_ico img {
+    width: 22px;
+    vertical-align: inherit;
+  }
+  .colong_sec_top ul li { margin-right: 0px; }
+  .colong_sec_top_li::before { width: 2px;    height: 19px; top: 5px;  }     
+
+}
+
+@media only screen and (max-width: 639px) {
+.cities_prt {   margin-left: 383px; }
+    
+
+}
+
+
+@media only screen and (max-width: 579px) {
+ .cities_prt { margin-left: 457px;  } 
+ .ancer_part { left: 36px;  }
+ .top_cities_sec .slick-prev {  bottom: -24px; left: 30% !important; }
+ .top_cities_sec .slick-next {  right: 32% !important;  }
+ .top_cities_sec .slick-next {  right: 32% !important; }
+  .about_your_space .slick-next {  right: 30% !important;  }
+  .about_your_space .slick-prev { left: 30% !important;  }
+  .popular_main_sec .slick-prev { bottom: -58px; left: 33% !important; }
+  .popular_main_sec .slick-next {  right: 34% !important; }
+  .Institutions_main .slick-prev {  left: 31% !important; }
+   .Institutions_main .slick-next {  right: 31% !important;  }
+   .colong_sec_top ul li {  padding-left: 36px; }
+   .popular_sec_left_main ul li a span img{width: 54px; height: 54px;}
+   .popular_sec_left_main h2 a {  padding: 0px 0px 10px 0px;  }
+   .popular_sec_left_main ul {  padding-right: 4px; }
+}
+
+
+
+@media only screen and (max-width: 479px) {
+   .cities_prt {  margin-left: 383px;  }
+   .top_cities_sec .slick-next { right: 27% !important; }
+   .top_cities_sec .slick-prev {  left: 28% !important; }
+   .about_your_space .slick-prev { left: 26% !important; }
+   .about_your_space .slick-next {  right: 26% !important; }
+   .Institutions_main .slick-prev{left: 26% !important;}
+   .Institutions_main .slick-next { right: 26% !important; }
+   .popular_main_sec .slick-next { right: 26% !important; }
+   .popular_main_sec .slick-prev { bottom: -58px;  left: 26% !important; }
+   .cities_prt {  margin-left: 341px; } 
+    .colong_sec_top ul li {  width: 48%;}
+}
+
+
+
+
+@media only screen and (max-width: 460px) {
+ 
+}
+
+
+
+@media only screen and (max-width: 413px) {
+ .ancer_part {  left: 7px;  }
+ .popular_sec_left_main ul li a {  font-size: 7px;} }
+ .popular_sec_left_main ul li a span img {
+    width: 34px;
+    height: 34px;
+  }
+
+
+
+
+
+
+@media only screen and (max-width: 374px) {
+.popular_sec_left_main ul li a span img {  width: 25px;  height: 25px;  }
+.popular_sec_left_main ul li a {  font-size: 4px; }
+.cities_prt {  margin-left: 292px;  }
+.cities_prt h2 {  font-size: 19px;  padding: 0px 11px; margin-bottom: 11px; }
+.ancer_part { left: 7px;  font-size: 10px;  } 
+.top_cities_sec .slick-prev {  left: 20% !important; }
+.top_cities_sec .slick-next {  right: 20% !important; }
+.about_your_space .slick-prev {   left: 20% !important; }
+.about_your_space .slick-next {  right: 21% !important; }
+.left_heding h6 { font-size: 15px;   }
+.Institutions_main .slick-prev { left: 19% !important;  }
+ .Institutions_main .slick-next {  right: 23% !important; }
+
+.left_hed h2 {  font-size: 15px; }
+
+}
+
+@media only screen and (max-width: 360px) {
+ 
+
+
+}
+
+
+@media only screen and (max-width: 375px) {
+ 
+}
+
+@media only screen and (max-width: 320px) {
+ 
+
+}
+
+
+

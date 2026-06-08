@@ -1,0 +1,987 @@
+
+
+@media screen and (min-width:1320px){
+  .container {   width: 1320px; }
+
+
+}
+
+
+@media screen and (min-width:768px){
+
+ }
+
+@media only screen and (max-width: 768px) {
+.refer-banner .col-sm-push-6 {  left: 0%;  width: 100%;} 
+.refer-banner .col-sm-push-6 {  padding: 0; left: 0%;  }
+.refer-banner .padding_right_none{left: 0%  !important; }
+.refer-banner  .col-sm-pull-6 {  right: 0px;  }}
+
+@media only screen and (max-width: 1320px) {
+
+   
+}
+
+
+@media only screen and (max-width: 1600px) {
+
+    
+}
+
+@media only screen and (max-width: 1599px) {
+ 
+    
+}
+
+@media only screen and (max-width: 1439px) {
+    
+  .community-slider .slick-prev {
+    left: 35%;
+  }
+
+  .community-slider .slick-next {
+    right: 35%;
+  }
+
+  .team_part_right ul li {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+}
+
+@media only screen and (max-width: 1365px) {
+.investors-profile .profile-content h3 { font-size: 20px; } 
+.profile-content ul {  padding: 0px;  width: 100%;  }
+.investors-profile .profile-pic { min-height: 253px;}
+.refer-banner p {  font-size: 16px;}
+.covid_hed_left {  width: 165PX;}
+.right_circule_abt{top: 0px;}
+.community-section-1 .members-content .members-box .content-box h2 {  font-size: 70px;}
+.community-section-2 .something-content h2 {  font-size: 35px;}
+.community-section-3 .phone-app-content h3 { font-size: 40px; margin-top: 26px; line-height: 47px;}
+.community-section-3 .phone-app-content ul li {  margin: 0px 43px 10px 0px;}
+}
+
+@media only screen and (max-width: 1279px) {
+.investors-profile .profile-pic { min-height: inherit;  }
+.profile-content ul { padding: 0px;  width: 90%;}
+.investors-profile .profile-content h3 {font-size: 20px;  margin: 3px 0px 3px 0px;}
+.investors-profile .profile-content h5 { font-size: 15px;  margin: 0px 0px 6px 0px;}
+
+.refer-banner .banner-right img {  width: 100%;  min-height: 769px; }
+.refer-banner p {  font-size: 15px;}
+.team_part_right ul {  margin-top: 0px;}
+.vision_cntent_prt { width: 73%;}
+.community-section-3 .phone-app-content h3 {  font-size: 38px;  margin-top: 18px;  font-weight: bold;  line-height: 43px;}
+.community-section-1 .members-content .members-box p {  padding-left: 30px;}
+.community-section-3 .phone-app-content ul li {margin: 0px 38px 10px 0px;}
+.community-section-3 .phone-app-content p {  margin-top: 8px;}
+.community-section-3 .phone-app-content ul{margin-top: 12px;}
+.banner-box p { font-size: 21px;}
+}
+
+
+
+@media only screen and (max-width: 1199px) {
+.investors-profile .profile-content ul li {  margin-top: 6px;   font-size: 11px;  }
+.refer-banner p {  font-size: 14px;}
+.refer-banner p span {  font-size: 24px;}
+.nospace_main_inner { padding: 20px 13px;}
+.covid_hed_left {  width: 222PX;  margin: 22px 10px;  max-height: 300px;}
+.right_about_crucle {  padding-right: 0; margin-top: 45px;}
+.about_us_part_main_prt_circule {  margin-top: inherit;}
+.about_like_img { margin-top: 78px;}
+.bottom_circule_abt p { line-height: 26px;}
+.vision_cntent_prt {  width: 68%; padding-left: 30px;}
+.vision_cntent_prt p {  font-size: 16px;}
+.team_part_right h2 {  font-size: 22px;  margin-top: 12px;}
+.team_part_right ul li { font-size: 14px;  margin-top: 10px; }
+.curle_cnt-box img{width: 100%;}
+.curle_cnt p {
+  font-size: 18px;
+}
+.about_founder_left {
+  min-height: 660px;
+}
+.banner-box h3 {  margin: 0px 0px 10px 0px;  font-size: 20px;}
+  .banner-box p {font-size: 19px;}
+  .src-section-1 {  width: 100%;  padding: 24px 0px 0px 0px;}
+  .src-section-1 .top-content h3{font-size: 20px;}
+  .src-section-1 .top-content {margin-bottom: 35px;}
+  .src-section-1 .main .slider-nav  .slick-next { right: 18px;  top: 42%;}
+.src-section-2 .top-content p {  width: 78%;}
+.src-section-2 .top-content h3 {  font-size: 20px;}
+.src-section-3 h3{font-size: 20px;}
+
+}
+
+@media only screen and (max-width: 1023px) {
+.refer-banner .banner-right img {    width: 100%;  min-height: 699px;  }
+.privasy_policy_main h4 {  margin: 10px 0px; }
+.privasy_policy_main h3 {  margin: 0px 0px 10px 0px;  }
+.vision_cntent_prt {  width: 64%;  }
+.refer-banner h3 {
+  font-size: 26px;
+}
+
+}
+
+@media only screen and (max-width: 991px) {
+.investors-wrapper .top-content h2 {   font-size: 18px;}
+.investors-wrapper .top-content {  width: 90%;   margin: 0 auto;  } 
+.investors-wrapper {  width: 100%;  background: #f1f4f6;  padding: 76px 0px 50px 0px;  }
+.investors-profile {  width: 100%;  border-radius: 16px 16px 16px 16px;}
+.investors-profile .profile-content h3 { font-size: 23px;  margin: 20px 0px 8px 0px; text-align: center;}
+.investors-profile .profile-content h5 {  font-size: 15px;   margin: 0px 0px 30px 0px;  text-align: center; position: relative;  }
+.investors-profile .profile-content h5::after {  border-bottom: solid 2px #ff5700;  position: absolute; left: 0;  top: 25px;  right: 0px; content: "";  width: 33%;  margin: 0 auto;}
+.investors-profile .profile-content ul li {  font-size: 16px;  margin-top: 17px;}  
+.investors-profile {  width: 100%;  border-radius: 16px 16px 16px 16px; padding: 0px 0px 20px 0px;}
+.refer-banner { padding-top: 114px;}
+.refer-banner .breadcrum_tw_new {  top: 75px;}
+.refer-banner h4 {  margin: 21px 0px 0px 0px;}
+.refer-banner .banner-but a {  padding: 4px 40px;  width: 100%;}
+.refer-banner .banner_left_refer{padding-left: 0px;}
+.refer-banner .banner-right img{min-height: auto;}
+.term_cond_tab_main_inr h2 {  font-size: 25px;  margin: 10px 0px;}
+.privasy_policy_main h3 {  font-size: 17px;}
+.tearm_part_main {  padding: 85px 25px 50px 20px;}
+.nospace_main_inner p {  font-size: 19px; padding: 10px 10px 0px 10px;}
+.about_banne_art {  padding: 72px 0px 0px 0px;}
+.nospace_main_inner { bottom: -142px;}
+.nospace_main_sec {  padding-bottom: 32px;}
+.breadcrum_tw_new {  top: 78px; }
+.covid_heading {  margin-top: 166px;}
+.covid_heading h2 { font-size: 20px;}
+
+.right_about_crucle p { font-size: 15px;}
+.right_about_crucle {  margin-top: 18px; padding-left: 19px;}
+.about_like_img {  position: absolute;  top: -31px;}
+.about_like_img img {  width: 100%;}
+.about_like_img {  top: 68px;}
+.vision_mision_left_img {  width: 119px;  float: left;}
+.bottom_circule_abt { width: 100%;  padding: 26px 70px;}
+.vision_cntent_prt {  padding-left: 11px;}
+.about_founder_left ul li {  font-size: 13px; margin-top: 10px;  padding: 0 20px;}
+.team_part_right h2 {  font-size: 20px; margin-top: 9px;}
+.team_part_right h3{font-size: 14px; margin-top: 8px;}
+.about_founder_left h2 {  padding: 0 20px;  margin-top: 11px; font-size: 20px;}
+.about_founder_left h3{margin-top: 10px;}
+.about_founder_left ul{margin-top: 0px;   padding: 0 7px;}
+.about_founder_main .heading_founder h3 {  margin: 18px 0 25px 0px; }
+.right_circule_abt { min-width: 491px;  min-height: 456px;  z-index: 9;}
+.bottom_circule_abt {  position: relative;  top: 434px;}
+.about_us_part_main_prt_circule {  margin-top: inherit;  min-height: 753px;}
+.banner-box h3 {  margin: 0px 0px 10px 0px; font-size: 17px;}
+.src-section-1 .top-content p{  width: 74%;}
+.src-section-2 .main .slider-box img{height: auto;}
+.banner-box {  padding: 10px 30px;  bottom: 62px;}
+.community-section-2 .something-content {  margin: 10px 0px 10px 0px;  text-align: center;}
+.community-section-1 .members-content{ max-width: inherit; width: 100%;}
+
+.community-banner-wrapper {  margin-top: 79px;  overflow: hidden;   margin-bottom: 18px;}
+.community-banner-wrapper .breadcrum_tw_new { top: 0px;  width: 100%;  background: #fff;  left: 0;  padding: 10px 0px 10px 0px;}
+.community-banner-wrapper .breadcrum_tw_new ul { margin: 0px;  padding-left: 15px;}
+.community-banner-wrapper .banner-wrapper .banner-img img {   width: 70%;  margin-top: 66px;}
+ 
+.community-section-1 .members-content {  display: inline-block;   width: 100%;  max-width: inherit;  border-radius: 40px;}
+.community-section-1 .members-content .members-box { width: 100%;}
+.community-section-1 .members-content .members-box p {  padding-left: 0;  text-align: center;  margin-bottom: 16px;}
+.community-section-2 .prowfile-box {  margin: 48px 0px 0 0px;}
+.community-section-3 .phone-app-content h3 { font-size: 22px; text-align: center;}
+.download-butn {  text-align: center;}
+.community-section-2 .something-content h2 {  font-size: 27px;}
+.community-section-1 .members-content .members-box .content-box h2 {  font-size: 70px;  text-align: center;}
+.community-section-5 .community-img-box .img-box { width: 88%; top: 37%;  position: absolute;  left: 0;  right: 0;  margin: 0 auto;  float: inherit;  bottom: 0;  width: 200px;}
+.community-slider .slick-prev { left: 31%;}
+.community-slider .slick-next {  right: 32%;}
+.community-section-1 .members-content .members-box .content-box p {  font-size: 25px; text-align: center;}
+.community-section-5 .top-content {  width: 100%;   margin: 0px 0px 50px 0px;}
+.inner_seven_section .img-box {  top: 0px !important;}
+ 
+ 
+
+}
+ 
+
+@media only screen and (max-width: 767px) {
+  .refer-banner h4 {
+    margin: 30px 0px 0px 0px;
+  }
+
+  .about_founder_left {
+    min-height: inherit;
+}
+
+  .mobile_show_comunity .slick-initialized .slick-slide {
+    display: block;
+    margin-right: 20px;
+}
+
+.mobile_show_comunity .slick-next {
+  display: none !important;
+}
+
+  .investors-wrapper .top-content {
+    margin-top: 80px;
+}
+
+.banner-box {
+  border-radius: 10px;
+}
+
+.desktop_part_show_comunity{display: none;}
+.mobile_show_comunity{display: block; width: 100%;
+  float: left;
+  margin-top: 0px;
+}
+
+#VisaChipCardVideo_new{height: 100% !important;}
+
+.src-section-2 .top-content p {  width: 88%;}
+.banner-box h3{display: none;}
+.src-section-1{padding: 0px;}
+.src-section-1 .top-content p {  width: 74%; line-height: 27px;  font-weight: lighter;}
+.search_prt .form-control { font-size: 19px; }
+.src-section-1 .slider-box a img{top: 37%;}
+.src-section-3 .search_prt {
+width: 100%;}
+
+.src-section-3 .search_prt{width: 100%;}
+.banner-wrapper { top: 51px;}
+
+.breadcrumb-csr .breadcrumb  li.active
+.breadcrumb-csr li a {  color: #000; text-decoration: none;}
+ .breadcrumb-csr .breadcrumb li a {  color: #000;}
+ .breadcrumb-csr .breadcrumb li.active {  color: #0e0e0e;}
+ .banner-csr {margin-top: 156px;}
+ .breadcrumb-csr {  top: 150px;  background: #fff; height: inherit;  width: 100%;}
+ .breadcrumb-csr .breadcrumb {  margin-top: 2px;}
+ .banner-box {  padding: 10px 30px;  bottom: 3px;}
+
+.profile-content ul {
+  padding: 0px;
+  width: 100%;
+  margin-top: 50px;
+  padding-left: 20px;
+  padding-right: 15px;
+}
+
+.investors-profile .profile-content { padding-left: 0px;}
+
+.investors-profile .profile-content h3 {
+  font-size: 23px;
+  margin: 30px 0px 8px 0px;
+  text-align: center;
+}
+
+.investors-profile .profile-content h5::after {
+  top: 35px;
+}
+
+  .breadcrum_tw_new ul .side_li_part {
+    padding-top: 4px;
+}
+
+.breadcrum_tw_new ul li {
+  padding-top: 0;
+}
+
+.breadcrum_tw_new {
+  top: 75px;
+  width: 100%;
+  background: #fff;
+  left: 0;
+  padding: 15px 0;
+  padding-left: 22px;
+}
+
+.refer-banner .padding_right_none {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.left_refer_img_prt img {
+  width: 100%;
+}
+
+.refer-banner {
+  padding-top: 0px;
+}
+
+
+.term_cond_tab_main_inr h2 {
+font-size: 20px;}
+.covid_hed_left {  width: 193PX; }
+.nospace_main_inner {  border-radius: 32px;}
+.nospace_main_inner {
+  padding: 35px 26px;
+}
+.nospace_main_inner p {
+  font-size: 16px;
+  padding: 20px 10px 0px 10px;
+}
+.about_banner_botton {
+  width: 100%;
+  float: left;
+  padding: 10px 0px 0px 0px;
+}
+
+.about_founder_left h2 {
+  padding: 0 20px;
+  margin-top: 33px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.about_founder_left h3 {
+  font-size: 18px;
+  padding: 20px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.about_founder_left h3::before {
+  content: "";
+  width: 32%;
+  height: 2px;
+  background: #ff5700;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+
+.about_founder_left ul {
+  margin-top: 19px;
+  padding: 0 7px;
+  padding-left: 32px;
+}
+.team_left_prt_image {
+  width: 100%;
+  float: left;
+}
+
+.team_left_prt_image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 36px;
+}
+
+.team_part_right h2 {
+  font-size: 20px;
+  margin-top: 18px;
+}
+
+.team_part_right h3 {
+  font-size: 14px;
+  margin-top: 18px;
+}
+
+.team_part_right ul {
+  margin-top: 12px;
+}
+
+.team_part_right {
+  width: 100%;
+  float: left;
+  padding-bottom: 25px;
+}
+.about_founder_main .heading_founder h3 {
+  margin: 48px 0 25px 0px;
+}
+
+.about_like_img {
+  top: inherit;
+  bottom: -88px;
+  left: 54px;
+  right: 0;
+  position: relative;
+  margin-top: 0;
+}
+
+.about_like_img img {
+  width: 65%;
+  /* margin: 0 auto; */
+  display: block;
+}
+
+.right_abt_img_sec_inner {
+  position: absolute;
+  top: 168px;
+  left: 108px;
+  width: 61%;
+  /* right: 0; */
+  /* margin: 0 auto; */
+}
+.bottom_circule_abt {
+  width: 98%;
+  padding: 48px 28px;
+  margin: 0 auto;
+  float: inherit;
+  border-radius: 50px;
+  top: 0;
+  min-height: inherit;
+  float: left;
+  margin-left: 3%;
+}
+.about_founder_left{margin-top: 30px;}
+.curle_cnt-box img{width: 60%;}
+.curle_cnt p {
+  font-size: 18px;
+}
+.right_about_crucle p {
+  font-size: 22px;
+  padding: 20px 50px;
+  text-align: center;
+}
+
+.right_abt_img_sec {
+  width: 100%;
+  float: left;
+  position: relative;
+  bottom: -29px;
+  z-index: 9;
+}
+
+.right_abt_img_sec img{width: 100%;}
+.about_us_part_main_prt_circule {
+  margin-top: inherit;
+  min-height: inherit;
+}
+.community-banner-wrapper .banner-wrapper .banner-img img {
+  width: 100%;  margin-top: 40px;}
+.community-section-1 .members-content {    max-width: inherit;  width: 100%; }
+.community-section-1 .members-content .members-box {
+width: 100%; float: left;}
+.community-banner-wrapper .banner-wrapper .banner-img img {
+width: 100%;
+margin-top: 100px;
+object-fit: scale-down;
+}
+
+}
+
+@media only screen and (max-width: 639px) {
+
+  .src-section-2 .top-content h3 {  font-size: 18px;}
+  .src-section-2 .top-content p {  width: 100%;  font-weight: lighter;}
+  .src-section-2 .blind-slider-nav .slick-list .slick-track .slick-slide div .slider-content h4{font-size: 12px;}
+  .src-section-1 .slider-nav .slick-list .slick-track .slick-slide div .slider-content h4 { font-size: 12px;}
+  .src-section-3 .search_prt {  width: 100%;}
+  .banner-box { width: 89%;}
+  .src-section-1 .top-content p { width: 100%;}
+  .src-section-3 .footer_search .input-group .search_right { top: 5px; width: 104px !important;  padding: 4px 0px 10px 0px;}
+  .search_prt .form-control {  font-size: 14px;}
+  .banner-wrapper { top: 62px;}
+  
+  .banner-box{padding: 22px 15px;}
+
+  .community-section-1 .members-content .members-box .content-box h2 {
+    font-size: 40px;
+    text-align: center;
+}
+.community-banner-wrapper .banner-img {
+  margin-bottom: 30px;
+}
+
+.community-banner-wrapper .banner-wrapper .banner-img img {
+  width: 60%;
+  margin-top: 25px;
+  object-fit: scale-down;
+}
+
+.investors-wrapper .top-content h2 {  font-size: 15px;  }  
+.tearm_part_main {   padding: 56px 25px 50px 20px; }  
+.covid_hed_left {  width: 173PX;}
+.nospace_main_inner p {  font-size: 17px;}
+.about_banne_art {  padding: 48px 0px 0px 0px;}
+.breadcrum_tw_new {
+  top: 57px;
+  left: 0px;
+}
+
+
+
+.covid_hed_left P {  font-weight: 300;}
+.right_circule_abt h3 {  text-align: center;  font-size: 22px;   margin: 0px 0px 26px 0px;  font-weight: 800;}
+
+.right_circule_abt {  max-width: 82%; min-height: 406px; top: 22px;}
+
+.refer-banner .breadcrum_tw_new {
+  top: 51px;
+}
+
+.about_banne_art img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+
+.nospace_main_inner p {
+  font-size: 14px;
+}
+
+.covid_heading h2 {
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.covid_hed_left {
+  width: 42%;
+  margin: 0;
+  margin: 4%;
+}
+
+.term_cond_tab_main_inr h2 {
+  font-size: 17px;
+  margin: 20px 0;
+}
+.privasy_policy_main h3 {
+  font-size: 15px;
+  margin: 20px 0;
+  font-size: 12px;
+  color: #504e4e;
+  font-weight: 100;
+  font-weight: normal !important;
+}
+
+.privasy_policy_main h4 {
+  color: #999;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  margin: 20px 0px;
+}
+
+.tearm_part_main .tab-wrapper h3 {
+  font-size: 15px;
+  font-weight: bold;
+  padding: 0px 0px 2px 0px;
+  color: #898989;
+  margin: 10px 0px;
+}
+
+.tearm_part_main .term_cond_tab_main_inr ul li a {
+  font-size: 16px;
+}
+.tearm_part_main .term_cond_tab_main_inr ul li {
+  float: left;
+  padding: 15px 17px;
+}
+
+}
+
+
+@media only screen and (max-width: 580px) {
+ 
+  .community-banner-wrapper .banner-wrapper .banner-img img {
+    width: 60%;
+    margin-top: 25px;
+    object-fit: scale-down;
+    height: inherit;
+    min-height: inherit;
+}
+
+.community-section-3 .phone-app-content h3 {
+  font-size: 22px;
+  text-align: left;
+}
+.community-section-3 .community-box {
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.community-section-1 .members-content .members-box .content-box h2 {
+  font-size: 30px;
+  text-align: center;
+  height: inherit;
+  padding: 0;
+  text-align: center;
+  line-height: 30px;
+}
+
+.mobile_comunity .prowfile-box .text a {
+  font-size: 13px;
+}
+
+.community-banner-wrapper {
+  margin-top: 79px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  min-height: inherit;
+}
+
+.community-section-1 .members-content .members-box {
+  width: 100%;
+  float: left;
+  margin-top: 20px;
+}
+.community-section-1 .members-content .members-box .content-box p {
+  font-size: 20px;
+  text-align: left;
+  padding-left: 50px;
+}
+.community-section-3 .phone-app-content ul li {
+  margin: 0px 0px 10px 0px;
+  width: 100%;
+}
+.community-section-5 .top-content p {
+  width: 90%;
+}
+
+.community-slider .slick-prev {
+  left: 20%;
+}
+
+.community-slider .slick-next {
+  right: 20%;
+}
+  .right_abt_img_sec_inner {
+    top: 121px;
+    left: 88px;
+    width: 60%;
+  }
+  .right_abt_img_sec_inner p {
+    font-size: 13px;
+  }
+  .right_abt_img_sec_inner h3 {
+    font-size: 16px;
+  }
+  .right_about_crucle p {
+    font-size: 17px;
+  }
+  .bottom_circule_abt p {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+  }
+
+
+
+
+}
+
+@media only screen and (max-width: 579px) {
+  .right_circule_abt {  max-width: 94%;  max-height: 788px;}
+  .bottom_circule_abt p { line-height: 26px;  font-weight: 300; }
+  .vision_cntent_prt p { font-size: 16px;  font-weight: 300; }
+
+
+  .bottom_circule_abt {
+    width: 94%;
+    padding: 48px 15px;
+    margin: 0 auto;
+    float: left;
+    border-radius: 50px;
+    top: 0;
+}
+
+.curle_cnt-box img {
+  width: 75%;
+}
+.curle_cnt p {
+  font-size: 15px;
+}
+.right_about_crucle p {
+  padding: 20px 10px;
+}
+
+.right_abt_img_sec_inner {
+  top: 92px;
+  left: 71px;
+  width: 60%;
+}
+
+}
+
+@media only screen and (max-width: 479px) {
+  .right_circule_abt {  max-width: 100%;  max-height: 393px;  overflow: hidden;  min-height: initial;}
+  .right_circule_abt p {   width: 97%;  font-size: 14px;   padding: 0px 74px 0px 73px;  padding-top: 46px;}
+  .about_us_part_main_prt_circule {  min-height: inherit;  padding-top: inherit;  }
+  .right_circule_abt p {  width: 100%; font-size: 13px;   padding: 0px 74px 0px 73px;   padding-top: 104px;}
+  .right_circule_abt h3 {  font-size: 18px;}
+  .refer-banner .breadcrum_tw_new {
+    top: 63px;
+}
+.community-banner-wrapper {
+  margin-top: 66px;
+}
+
+.community-section-1 .members-content {
+  padding: 30px 10px;
+  padding-top: 0;
+}
+
+.community-section-1 {
+  width: 100%;
+  float: left;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.community-section-1 .members-content .members-box p {
+  font-size: 13px;
+}
+.community-section-1 .members-content .members-box .content-box h2 {
+  font-size: 23px;
+  text-align: left;
+  line-height: 30px;
+  padding-left: 28px;
+}
+
+.community-section-2 .something-content h2 {
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.community-section-2 .something-content p {
+  font-size: 16px;
+}
+.mobile_show_comunity .slick-dotted.slick-slider {
+  margin-bottom: 0;
+}
+
+.community-section-3 .phone-app-content h3 {
+  font-size: 14px;
+  text-align: left;
+  line-height: 25px;
+}
+
+.community-section-3 .phone-app-content p {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.community-section-3 .phone-app-content ul li a {
+  font-size: 14px;
+}
+.community-section-3 .phone-app-content ul li {
+  margin: 0px 0px 0px 0px;
+  width: 100%;
+}
+
+.community-section-4 .top-content h2 {
+  font-size: 15px;
+}
+
+.community-section-4 {
+  width: 100%;
+  padding: 24px 0px;
+  padding-bottom: 0;
+}
+.community-section-5 .right_ancer {
+  bottom: 0;
+}
+.community-section-5 .left_hed h2 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.community-section-5 .community-box h2 {
+  color: #000000;
+  font-size: 16px;
+}
+.community-section-5 .top-content p {
+  width: 99%;
+}
+
+.community-section-3 .phone-app-content .download-butn a .download-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.community-section-3 .phone-app-content .download-butn a {
+  font-size: 15px;
+}
+
+.community-section-5 .top-content h3 {
+  text-align: center;
+  color: #000000;
+  font-size: 16px;
+}
+
+.mobile_show_comunity .slick-prev {
+  display: none !important;
+}
+
+.community-section-1 .members-content .members-box .content-box p {
+  font-size: 16px;
+  text-align: left;
+  padding-left: 30px;
+}
+
+.banner-wrapper .banner-img img {
+  width: 100%;
+  min-height: 230px;
+  object-fit: cover;
+}
+
+.investors-profile .profile-content h3 {
+  font-size: 17px;
+}
+  .about_founder_left ul {
+    margin-top: 19px;
+    padding: 0 7px;
+    padding-left: 22px;
+}
+.refer-banner p span {
+  font-size: 24px;
+  display: block;
+  margin: 10px 0;
+}
+
+.refer-banner .refer_message_bottom_left ul {
+  padding: 0px;
+  list-style: none;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+.covid_hed_left {
+  width: 46%;
+  margin: 0;
+  margin: 2%;
+}
+.nospace_main_inner {
+  width: 94%;
+}
+
+.nospace_main_inner {
+  padding: 20px 16px;
+}
+
+.curle_cnt p {
+  font-size: 13px;
+}
+.curle_cnt {
+  width: 218px;
+  top: -112px;
+}
+.right_about_crucle {
+  padding-left: 0;
+}
+.right_about_crucle p {
+  font-size: 13px;
+}
+.bottom_circule_abt {
+  width: 100%;
+  padding: 48px 15px;
+  margin: 0 auto;
+  float: left;
+  border-radius: 50px;
+  top: 0;
+}
+  
+}
+
+
+
+
+@media only screen and (max-width: 460px) {
+.investors-profile .profile-content ul li {font-size: 15px;} 
+.refer-banner h3 { font-size: 22px;}
+.refer-banner h4 { margin: 19px 0px 0px 0px; }
+.nospace_main_inner h2 {  font-size: 19px;  max-width: 59%;  margin: 0 auto;}
+.nospace_main_inner p { font-size: 14px; font-weight: 500;}
+.team_part_right { width: 100%;  float: left;}
+.team_left_prt_image {  width: 100%;  float: left;}
+.refer-banner h4 {
+  font-size: 16px;
+}
+
+}
+
+
+
+@media only screen and (max-width: 413px) {
+.refer-banner h3 {   font-size: 17px; }
+.term_cond_tab_main_inr h2 {   margin: 20px 0px 8px 0px; font-weight: 700; }
+
+.about_banne_art {  padding: 64px 0px 0px 0px;}
+.about_banne_art .breadcrum_tw_new {  top: 69px;}
+.nospace_main_inner {  bottom: -165px;}
+.right_circule_abt {
+  max-width: 100%;
+  max-height: 359px;
+  overflow: hidden;
+}
+
+.tearm_part_main .term_cond_tab_main_inr ul li {
+  float: left;
+  padding: 8px 10px;
+}
+
+.banner-box {   width: 90%; padding: 22px 3px;}
+.banner-box {  width: 90%;  padding: 16px 20px;  margin-bottom: 19px;}
+.banner-box p {font-size: 17px;}
+.breadcrumb-csr {  top: 139px;}
+.breadcrumb-csr .breadcrumb {  margin-top: 2px;  padding: 15px 15px;  margin-bottom: 0;}
+.banner-wrapper {  top: 35px;}
+.src-section-2 .main .blind-slider-nav .slick-next {  top: 39%;}
+.search_prt.footer_search .form-control::placeholder{font-size: 11px}
+
+ 
+}
+
+
+
+
+
+
+@media only screen and (max-width: 374px) {
+  .refer-banner h3 { font-size: 15px;  }
+  .privasy_policy_main h3 {  font-size: 14px;  font-weight: 800;  }
+  .covid_heading h2 {   font-size: 18px;}
+  .nospace_main_inner {  bottom: -232px;  }
+  .nospace_main_inner h2 {  font-size: 18px; max-width: 70%;}
+  .nospace_main_inner {  bottom: -178px; }
+ 
+  .vision_mision_left_img {
+    width: 80px;
+    float: left;
+}
+.covid_heading h2 {
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.covid_hed_left img {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto;
+}
+
+.banner-box p {font-size: 14px;}
+  .src-section-2 .main .blind-slider-nav .slick-next {  top: 39%;}
+  .src-section-1 .slider-nav .slick-list .slick-track .slick-slide div .slider-content h4 {font-size: 11px;}
+  .src-section-2 .blind-slider-nav .slick-list .slick-track .slick-slide div .slider-content h4 {font-size: 11px;}
+
+}
+
+
+@media only screen and (max-width: 375px) {
+  
+    
+ }
+
+@media only screen and (max-width: 360px) {
+ 
+
+
+}
+
+
+
+@media only screen and (max-width: 320px) {
+
+   
+
+
+
+}
+
+
+

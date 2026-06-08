@@ -1,0 +1,614 @@
+
+@media screen and (min-device-width:767px), screen and (max-width:1280px) {
+   
+
+
+    .inner_form_prt .form-control {
+        padding-left: 5px;
+    }
+
+    }
+
+
+@media only screen and (max-width: 1439px) {
+
+    .left_tabing_top ul.tabs li.current::before{left: 10px;}
+    .left_tabing_top ul.tabs li::before{left: 10px; }
+
+   
+
+    .similer_properties_left_girls_ico .icon_prt_boy_girl img {
+        width: 31px;
+    }
+
+    .similer_properties_left_girls_ico .icon_prt_boy_girl {
+        width: 39px;
+        height: 39px;
+    }
+
+    .cntent_girls_boy {
+        font-size: 10px;
+    }
+
+}
+
+@media only screen and (max-width: 1439px) {
+
+   
+    
+}
+
+
+@media only screen and (max-width: 1320px) {
+
+    .cntent_girls_boy {
+        font-size: 9px;
+    }
+
+    .one_board_sec_left_prt {
+        width: 37%;
+    }
+
+}
+
+
+@media only screen and (max-width: 1199px) {
+
+    .one_board_sec_left_prt {
+        width: 47%;
+    }
+
+    .similer_properties_left_girls_ico .icon_prt_boy_girl {
+        width: 35px;
+        height: 35px;
+    }
+    .similer_properties_left_girls_ico .icon_prt_boy_girl img {
+        width: 27px;
+    }
+
+    .cntent_girls_boy {
+        width: 61%;
+    }
+
+    html {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .popular_sec_left_main ul li a span img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .booking_btn_prt a {
+        width: 42%;
+    }
+
+}
+
+@media only screen and (max-width: 991px) {
+    
+
+
+    .saket_sec_main .right_saket_sec ul li a span img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .popular_sec_left_main ul li {
+        float: left;
+        /* margin-right: 10px; */
+        margin: 0 3px;
+    }
+    .booking_btn_prt a {
+        width: 41%;
+    }
+
+    .booking_btn_prt a {
+        width: 41%;
+        font-size: 11px;
+    }
+    .left_tabing_top .tabs .or_part {
+        margin: 0 20px;
+    }
+    .left_tabing_top ul.tabs li {
+        padding: 8px 10px;
+        text-align: right;
+    }
+
+    .left_tabing_top ul.tabs li {
+        text-align: left;
+        border-radius: 5px;
+    }
+
+    .one_board_sec_left_prt .left_bed {
+        width: 55px;
+        margin-top: 0;
+    }
+
+    .one_board_sec_left_prt .left_bed .product_det {
+        position: absolute;
+        right: -2px;
+        top: -18px;
+    }
+
+    .right_mrg_prtt {
+        float: left;
+        margin-left: 20px;
+    }
+
+    .quratos_bed_prt {
+        width: 87%;
+        margin: 0 15px;
+    }
+    .quratos_bed_prt_right h5 {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .quratos_bed_prt_right h5 span {
+        font-size: 13px;
+
+    }
+    
+    .form_main .form-group {
+        width: 40%;
+    }
+
+    .quratos_bed_prt {
+        margin-top: 10px;
+    }
+
+    .similer_properties_sec_main .slick-dots {
+        position: absolute;
+        bottom: -40px;
+    }
+
+    .similer_properties_sec_main .slick-prev {
+        position: absolute;
+        bottom: -46px;
+    }
+
+    .similer_properties_sec_main .slick-next {
+        position: absolute;
+        bottom: -46px;
+    }
+
+   
+}
+
+
+@media only screen and (max-width: 767px) {
+
+    .left_tabing_top ul.tabs li {
+        text-align: left;
+        border-radius: 10px;
+    }
+   
+    .popular_sec_left_main h2 {
+        min-height: 48px;
+    }
+    
+    .booking_sec_ .panel-group .panel-heading a {
+        color: #000;
+        padding-top: 0;
+    }
+
+    .footer_bottom_main {
+        margin-bottom: 40px;
+    }
+
+    .saket_sec_main .right_saket_sec .booking_btn_prt a {
+        width: 35%;
+    }
+
+    .saket_sec_main .right_saket_sec h3 {
+        margin: 0;
+        font-weight: bold;
+    }
+
+    .saket_sec_main .right_saket_sec p {
+        font-size: 14px;
+    }
+
+    .popular_sec_left_main h2 a {
+        min-height: inherit;
+    }
+
+    .popular_sec_left_main p {
+        min-height: inherit;
+    }
+
+
+    .booking_btn_prt a {
+        width: 46%;
+        font-size: 17px;
+    }
+
+    .popular_main_sec .booking_btn_prt a{width: 100%;}
+
+.tabing_hed_prt h2 {
+    padding-left: 0;
+}
+.left_tabing_top ul.tabs {
+    padding-left: 0;
+}
+
+.tabing_payment_method {
+    padding: 0 0px;
+}
+
+.quratos_bed_prt {
+    width: 94%;
+}
+
+.payment_top_hed h2 {
+    padding-left: 0;
+    font-size: 20px;
+}
+
+.booknow_main .col-xs-12 {
+    padding: 0;
+    padding-right: 15px !important;
+}
+
+.summery_part_right_sec_main {
+    margin: 0 0px;
+}
+
+.open_tab_main .panel-group {
+    margin: 0 0px;
+}
+
+.one_board_sec_left_prt {
+    width: 48%;
+}
+.booking_sec_ {
+    padding: 0;
+}
+
+.booknow_main .col-xs-12{padding: 0;}
+
+.booknow_main .col-xs-12{padding: 0;}
+
+.booknow_main .open_tab_main .panel-group{padding: 0;}
+
+.summery_part_right_sec_main {
+
+margin-top: 30px; width: 100%;
+}
+
+.tabing_cneent_top .container-fluid{padding-right: 0;}
+
+.tabing_hed_prt {
+    padding-left: 0;
+}
+
+.left_tabing_top {
+    padding-left: 0;
+}
+
+.form_main .form-group {
+    width: 43%;
+}
+
+.book_now_2 .col-xs-12 {
+    padding: 0;
+    padding-right: 0px !important;
+}
+
+}
+
+
+@media only screen and (max-width: 639px) {
+
+    .tabing_hed_prt h2 {
+        font-size: 20px;
+    }
+
+    .one_board_sec_left_prt {
+        width: 47%;
+    }
+
+    .left_tabing_top ul.tabs li {
+        width: 41%;
+        font-size: 16px;
+    }
+
+    .left_tabing_top input {
+        width: 15px;
+        height: 15px;
+    }
+
+    .left_tabing_top label {       
+        margin-bottom: 0;
+    }
+
+    .form_main .form-group {
+        width: 40%;
+    }
+
+    .saket_sec_main .right_saket_sec h2 a {
+        font-size: 15px;
+    }
+
+    .quratos_bed_prt {
+        width: 93%;
+    }
+
+    .popular_sec_left_main ul li a span {
+        padding: 8px 3px;
+        width: inherit;
+        height: inherit;
+        /* float: left; */
+        display: block;
+    }
+
+    .saket_sec_main .right_saket_sec .booking_btn_prt a {
+        width: 100%;
+        padding: 3px 0;
+        font-size: 14px;
+    }
+
+    .saket_sec_main .right_saket_sec {
+        width: 60%;
+        float: left;
+        padding-left: 20px;
+    }
+
+
+    .saket_sec_main .popular_sec_img_prt {
+        width: 40%;
+        float: left;
+    }
+
+    .saket_sec_main {
+        width: 100%;
+        float: left;
+        border-bottom: inherit;
+        padding-bottom: 15px;
+        padding-top: 15px;
+    }
+
+
+    .popular_home_mrg ul li a span img {
+        width: 30px;
+        height: 30px;
+    }
+    .popular_home_mrg ul li a span {
+        padding: 8px 0px;
+    }
+    .popular_home_mrg ul li a {
+        font-size: 9px;
+    }
+}
+
+
+@media only screen and (max-width: 479px) {
+
+    .left_tabing_top ul.tabs li {
+        width: 43%;
+        padding-left: 2px;
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .left_tabing_top .tabs .or_part {
+        margin: 0 5px;
+    }
+
+    .left_tabing_top input {
+        width: 12px;
+        height: 12px;
+        margin-right: 6px;
+        margin-top: 2px;
+    }
+
+    .left_tabing_top ul.tabs li.current::before {
+        width: 14px;
+        height: 14px;
+    }
+
+    .left_tabing_top ul.tabs li::before {
+        width: 14px;
+        height: 14px;
+    }
+
+    .popular_sec_left_main ul li a span img {
+        width: 30px;
+        height: 30px;
+    }
+   
+    .popular_sec_left_main ul li a span {
+        padding: 8px 0px;
+    }
+
+    .one_board_sec_left_prt .left_bed .product_det {
+        position: absolute;
+        right: 2px;
+        top: -5px;
+    }
+
+    .popular_sec_left_main ul li a {
+        font-size: 9px;
+    }
+    .saket_sec_main .right_saket_sec ul li a span img {
+        width: 25px;
+        height: 25px
+    }
+
+    .saket_sec_main .right_saket_sec ul li {
+        float: left;
+        /* margin-right: 10px; */
+        margin: 0 2px;
+    }
+
+    .saket_sec_main .right_saket_sec ul {
+        padding-right: 3px;
+    }
+
+    .saket_sec_main .sold_out_prt {
+        left: 12px;
+        bottom: 30px;
+    }
+
+    .model_btn_prt {
+        padding: 6px 19px;
+        margin-right: 15px;
+        margin-left: 0px;
+    }
+
+    .quratos_bed_prt {
+        width: 90%;
+    }
+
+    .form_main .form-group {
+        width: 100%;
+    }
+
+    .left_tabing_top ul.tabs li::before {
+        left: 4px;
+    }
+
+    .abt_inner_prt h2 {
+        font-size: 20px;
+    }
+
+    .abt_inner_prt p {
+        font-size: 12px;
+    }
+
+ 
+    .popular_sec_left_main ul {
+        margin-top: 3px;
+    }
+
+    .popular_sec_left_main h3 {
+        margin-top: 5px;
+        font-size: 15px;
+    }
+    .booking_btn_prt a {
+        width: 100%;
+        font-size: 16px;
+        padding: 5px 0;
+    }
+
+    .popular_sec_left_main {
+        width: 100%;
+        padding: 0 5px;
+    }
+
+  
+
+    .offer_right h2 {
+        font-size: 25px;
+    }
+
+    .offer_right p {
+        font-size: 13px;
+    }
+    .open_tab_main h3 {
+        padding-left: 1px;
+        margin-bottom: 21px;
+        font-size: 18px;
+        color: #000;
+    }
+
+    .open_tab_main {
+        margin-top: 0px;
+    }
+
+    .open_tab_main .panel-group .panel-title .collapsed {
+        background: #fff;
+        color: #000;
+        font-weight: 700;
+        font-size: 13px;
+    }
+
+    .open_tab_main .panel-title {
+        font-size: 13px;
+    }
+
+    .popular_home_mrg ul li a span img {
+        width: 25px;
+        height: 25px;
+    }
+
+}
+
+@media only screen and (max-width: 380px) {
+    .popular_sec_left_main ul li a {
+        font-size: 7px;
+    }
+}
+
+
+
+@media only screen and (max-width: 360px) {
+    .popular_home_mrg ul li a span img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .one_board_sec_left_prt .left_bed {
+        width: 45px;
+        margin-top: 0;
+    }
+
+
+    .left_tabing_top ul.tabs li {
+        width: 39%;
+    }
+
+    .model_btn_prt{
+        margin-right: 8px;
+    }
+    .left_tabing_top .tabs span {
+        margin: 0 5px;
+    }
+
+    .left_tabing_top ul.tabs li {
+        width: 42%;
+    }
+    .left_tabing_top ul.tabs li::before {
+        top: 13px;
+    }
+
+    .left_tabing_top ul.tabs li.current::before {
+        top: 13px;
+    }
+
+    .one_board_sec_left_prt {
+        padding: 20px 5px;
+    }
+
+    .one_board_sec_left_prt {
+        width: 46%;
+    }
+
+    .one_board_sec_left_prt .left_bed .product_det {
+        position: absolute;
+        right: 3px;
+        top: -6px;
+    }
+
+    .similer_properties_sec_main .slick-prev {
+        left: 21% !important;
+    }
+
+    .similer_properties_sec_main .slick-next {
+        right: 21% !important;
+    }
+
+}
+
+
+@media only screen and (max-width: 340px) {
+
+    .popular_sec_left_main ul li a {
+        font-size: 6px;
+    }
+
+}
+
+
